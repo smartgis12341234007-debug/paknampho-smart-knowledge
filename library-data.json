@@ -1,5 +1,5 @@
 {
-  "version": "1.0-rc3.4",
+  "version": "1.0-rc3.5",
   "documents": [
     {
       "id": "DOC-0003",
@@ -208,15 +208,20 @@
         "มาตรา 53",
         "โอนกรรมสิทธิ์"
       ],
-      "description": "ตารางคำวินิจฉัย คำปรึกษาหรือคำแนะนำ ครั้งที่ 1/2568 ข้อ 8 หน้า 12; เปิดเอกสารราชการฉบับเต็มจากกรมส่งเสริมการปกครองท้องถิ่น",
-      "sourceUrl": "https://www.dla.go.th/upload/document/type2/2568/9/34766_4_1756956545184.pdf?time=1756957143732",
-      "sourcePage": 12,
+      "description": "ชุดเอกสารข้อหารือกรุงเทพมหานคร จัดเก็บในคลังกฎหมาย Google Drive จำนวน 2 ไฟล์; โปรดตรวจสอบรายละเอียดจากต้นฉบับ",
       "related": [
         "DOC-0009",
         "DOC-0007"
       ],
       "mimeType": "application/pdf",
-      "publishStatus": "PUBLISHED"
+      "publishStatus": "PUBLISHED",
+      "fileId": "1AwmX8iohuubhyqPeYzHJOXxXkdKvVTFA",
+      "attachments": [
+        {
+          "fileId": "1zBVKqyCMz4pkODHIE3nOFlrtrbGpDBTD",
+          "title": "ไฟล์ที่ 2"
+        }
+      ]
     }
   ],
   "note": "Nine reference PDFs selected after text screening. Six withheld for scan, personal data, credential or legal review. Anonymous access and screenshot-level screening remain unverified.",
