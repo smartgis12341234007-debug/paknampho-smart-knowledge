@@ -1,5 +1,84 @@
 {
-  "version": "1.0-rc1",
-  "documents": [],
-  "note": "Public manifest: only verified and approved PDFs. Do not include held file IDs."
+  "version": "1.0-rc2",
+  "documents": [
+    {
+      "id": "DOC-0003",
+      "fileId": "1TJBdTzjvV4kVMM0EwhI2PuE4G_vnskGF",
+      "title": "คู่มือคำนวณราคาประเมินที่ดินเอกสารสิทธิประเภทอื่น",
+      "category": "ภาษีที่ดินและสิ่งปลูกสร้าง",
+      "tags": [
+        "ราคาประเมิน",
+        "กรมธนารักษ์",
+        "เอกสารสิทธิ",
+        "น.ส. 3"
+      ],
+      "description": "คู่มือของนายสอาด วงศ์ใหญ่ สำหรับศึกษาแนวทางคำนวณ ต้องตรวจหลักเกณฑ์และรอบบัญชีปัจจุบันก่อนใช้",
+      "related": [
+        "DOC-0005",
+        "DOC-0009"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0005",
+      "fileId": "15gFK3WaIvamiAsAU1ffzBtf00fT-695t",
+      "title": "คู่มือการใช้บัญชีกำหนดราคาประเมินทุนทรัพย์ที่ดินรายแปลง",
+      "category": "ภาษีที่ดินและสิ่งปลูกสร้าง",
+      "tags": [
+        "กรมธนารักษ์",
+        "ราคาประเมิน",
+        "บัญชีรายแปลง"
+      ],
+      "description": "เอกสารอ้างอิงของกรมธนารักษ์ กล่าวถึงรอบบัญชี 2559–2562 ไม่ใช่บัญชีราคาปัจจุบัน",
+      "related": [
+        "DOC-0003"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0009",
+      "fileId": "1JGSsa1LA4ktUnnkcHUcdmeZvue-3Zqwo",
+      "title": "เอกสารบรรยายภาษีที่ดินและสิ่งปลูกสร้าง",
+      "category": "ภาษีที่ดินและสิ่งปลูกสร้าง",
+      "tags": [
+        "กรมส่งเสริมการปกครองท้องถิ่น",
+        "ผู้เสียภาษี",
+        "โอนกรรมสิทธิ์",
+        "มาตรา 44",
+        "มาตรา 53",
+        "มือใหม่"
+      ],
+      "description": "เอกสารประกอบการเรียนรู้ มีตัวอย่างการโอนที่ดินและการประเมิน ไม่ยืนยันว่าเป็นคู่มือทางการฉบับเต็ม",
+      "related": [
+        "DOC-0003",
+        "DOC-0005",
+        "DOC-0010"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0010",
+      "fileId": "1B38K5KQ6M73-rLDkwlWdy4uQ6PJcHc8e",
+      "title": "เอกสารบรรยายภาษีป้าย (6 สิงหาคม 2568)",
+      "category": "ภาษีป้าย",
+      "tags": [
+        "กรมส่งเสริมการปกครองท้องถิ่น",
+        "ภ.ป.1",
+        "มาตรา 6",
+        "มาตรา 12",
+        "มาตรา 14",
+        "มือใหม่"
+      ],
+      "description": "เอกสารบรรยายเกี่ยวกับนิยามป้าย ผู้เสียภาษี การยื่นแบบและข้อยกเว้น ตรวจสอบกฎหมายปัจจุบันก่อนใช้",
+      "related": [
+        "DOC-0009"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    }
+  ],
+  "note": "First release: user-authorized links, text-level screening only; anonymous PDF access and image-level QC not verified. Remaining documents held."
 }
