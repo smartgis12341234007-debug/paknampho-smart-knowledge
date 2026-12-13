@@ -1,5 +1,5 @@
 {
-  "version": "1.0-rc2.2",
+  "version": "1.0-rc2.4",
   "documents": [
     {
       "id": "DOC-0003",
@@ -143,7 +143,53 @@
       ],
       "mimeType": "application/pdf",
       "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0006",
+      "fileId": "1oqXwXAnXfEm62r2kl_KLx8gYhlWu-i-2",
+      "title": "คู่มือระบบบูรณาการทะเบียนทรัพย์สิน LTAX ONLINE — ว 5754",
+      "category": "ทะเบียนทรัพย์สิน",
+      "tags": [
+        "คู่มือกรม",
+        "LTAX ONLINE",
+        "Single Sign-On",
+        "DBD",
+        "GISTDA",
+        "ไปรษณีย์ไทย",
+        "มือใหม่"
+      ],
+      "description": "คู่มือการเข้าสู่ระบบและเชื่อมโยงข้อมูลระหว่างหน่วยงาน รวมถึงการจัดส่งเอกสารทางไปรษณีย์ ควรตรวจสอบรุ่นระบบก่อนใช้",
+      "related": [
+        "DOC-0011",
+        "DOC-0012"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0011",
+      "fileId": "15a8mQAOQaFuJ93-gESmo-1L97Eok3n0n",
+      "title": "คู่มือการใช้งาน LTAX ONLINE — การบันทึกทะเบียนทรัพย์สิน",
+      "category": "ทะเบียนทรัพย์สิน",
+      "tags": [
+        "LTAX ONLINE",
+        "เจ้าของทรัพย์สิน",
+        "ที่ดิน",
+        "สิ่งปลูกสร้าง",
+        "ภาษีป้าย",
+        "ว 5216",
+        "ว 3952",
+        "มือใหม่"
+      ],
+      "description": "คู่มือขั้นตอนการบันทึกทะเบียนและจัดเก็บภาษี อ้างอิงฐานปีภาษี 2567 ใช้ศึกษาและตรวจสอบหน้าจอรุ่นปัจจุบันก่อนปฏิบัติ",
+      "related": [
+        "DOC-0006",
+        "DOC-0009",
+        "DOC-0010"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
     }
   ],
-  "note": "Seven reference links selected after text-level screening; anonymous access and embedded screenshots not fully verified. Eight remaining documents held for review."
+  "note": "Nine reference PDFs selected after text screening. Six withheld for scan, personal data, credential or legal review. Anonymous access and screenshot-level screening remain unverified."
 }
