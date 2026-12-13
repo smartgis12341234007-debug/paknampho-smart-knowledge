@@ -1,5 +1,5 @@
 {
-  "version": "1.0-rc2.4",
+  "version": "1.0-rc3.3",
   "documents": [
     {
       "id": "DOC-0003",
@@ -191,5 +191,43 @@
       "publishStatus": "PUBLISHED"
     }
   ],
-  "note": "Nine reference PDFs selected after text screening. Six withheld for scan, personal data, credential or legal review. Anonymous access and screenshot-level screening remain unverified."
+  "note": "Nine reference PDFs selected after text screening. Six withheld for scan, personal data, credential or legal review. Anonymous access and screenshot-level screening remain unverified.",
+  "pending": [
+    {
+      "id": "DOC-0001",
+      "title": "หารือการออกหนังสือรับรองที่ดิน",
+      "category": "หนังสือหารือ",
+      "status": "REVIEW_PENDING"
+    },
+    {
+      "id": "DOC-0002",
+      "title": "คู่มือการกรอกแบบบันทึกข้อมูลที่ดินและสิ่งปลูกสร้าง",
+      "category": "คู่มือปฏิบัติงาน",
+      "status": "REVIEW_PENDING"
+    },
+    {
+      "id": "DOC-0004",
+      "title": "การส่งชั้นข้อมูล LTAX GIS เข้า LTAX 3000 V4.0",
+      "category": "แผนที่ภาษี / GIS",
+      "status": "REVIEW_PENDING"
+    },
+    {
+      "id": "DOC-0008",
+      "title": "แบบทดสอบ LTAX ONLINE 2569",
+      "category": "คู่มือปฏิบัติงาน",
+      "status": "REVIEW_PENDING"
+    },
+    {
+      "id": "DOC-0013",
+      "title": "แผนภูมิขั้นตอนการจัดเก็บภาษีที่ดินและสิ่งปลูกสร้าง",
+      "category": "ภาษีที่ดินและสิ่งปลูกสร้าง",
+      "status": "REVIEW_PENDING"
+    },
+    {
+      "id": "DOC-0015",
+      "title": "ภาคผนวกเพิ่มเติม",
+      "category": "รอจำแนกเพิ่มเติม",
+      "status": "REVIEW_PENDING"
+    }
+  ]
 }
