@@ -1,5 +1,5 @@
 {
-  "version": "1.0-rc2.1",
+  "version": "1.0-rc2.2",
   "documents": [
     {
       "id": "DOC-0003",
@@ -103,7 +103,47 @@
       ],
       "mimeType": "application/pdf",
       "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0012",
+      "fileId": "1PpWiq4wQ1b0TiZqnUMYllPGFDq6MZZOH",
+      "title": "การสร้าง AppSheet สำหรับสำรวจภาคสนาม",
+      "category": "แผนที่ภาษี / GIS",
+      "tags": [
+        "AppSheet",
+        "QGIS",
+        "Google Sheets",
+        "CSV",
+        "KML",
+        "EPSG:4326"
+      ],
+      "description": "เอกสารอบรมสร้างแอปเก็บข้อมูลภาคสนามและส่งออกข้อมูล GIS; ตรวจสอบความเข้ากันได้กับซอฟต์แวร์ปัจจุบันก่อนใช้",
+      "related": [
+        "DOC-0014"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "DOC-0014",
+      "fileId": "1rn_8EoaMhkBJQbZ4vBz1T4ZSnyYFfq_u",
+      "title": "คู่มือวัดพื้นที่ด้วย GLandMeasure",
+      "category": "แผนที่ภาษี / GIS",
+      "tags": [
+        "งานสำรวจ",
+        "วัดพื้นที่",
+        "GLandMeasure",
+        "แผนที่แม่บท",
+        "2562"
+      ],
+      "description": "เอกสารประกอบการอบรม 14–18 สิงหาคม 2562 โดยนายสอาด วงศ์ใหญ่ ใช้ศึกษาแนวทางสำรวจ ไม่รับรองความแม่นยำแทนงานรังวัด",
+      "related": [
+        "DOC-0012",
+        "DOC-0003"
+      ],
+      "mimeType": "application/pdf",
+      "publishStatus": "PUBLISHED"
     }
   ],
-  "note": "First release: user-authorized links, text-level screening only; anonymous PDF access and image-level QC not verified. Remaining documents held."
+  "note": "Seven reference links selected after text-level screening; anonymous access and embedded screenshots not fully verified. Eight remaining documents held for review."
 }
